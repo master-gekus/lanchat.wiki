@@ -8,4 +8,4 @@ executable for 32-bit version of Windows. See [[requirements|Requirements-for-ru
 * [lanchat-x64.zip](http://gekus.ru/lanchat/releases/0.0.3/lanchat-x64.zip) (7.7M) -
 full pack for 64-bit version of Windows.
 * [lanchat-x86.zip](http://gekus.ru/lanchat/releases/0.0.3/lanchat-x86.zip) (6.4M) -
-full pack for 64-bit version of Windows.
+full pack for 32-bit version of Windows.
