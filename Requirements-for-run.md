@@ -11,10 +11,10 @@ You can simple download Qt libraries hear:
 
 Or downdload full complect from [official Qt site](http://www.qt.io/download).
 
-Additionally, you will need to install [todo].
+Additionally, you will need to install [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-US/download/details.aspx?id=40784).
 
 ### For Linux
-You should use your system's packet manager (such as `apt-get` on `Ubuntu`):
+You should use your system's packet manager (such as `apt-get` on `Ubuntu`) to install Qt libraries form official repository of your linux. For example, un `ubuntu` 14.x or greater:
 
 `sudo apt-get install libqt5core5a libqt5gui5 libqt5widgets5 libqt5network5`
 
